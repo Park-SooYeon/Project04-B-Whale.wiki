@@ -1,0 +1,1 @@
+프로젝트에 관한 내용은 [이곳 Wiki](https://github.com/boostcamp-2020/Project04-B-Whale/wiki)에서 자세히 보실 수 있습니다:D
